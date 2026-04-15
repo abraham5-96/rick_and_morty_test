@@ -41,7 +41,7 @@ class _CharacterCardState extends State<CharacterCard>
   }
 
   void _onFavoriteTap() {
-    // Запускаем анимацию
+    // запускается анимация
     _scaleController.forward().then((_) => _scaleController.reverse());
     widget.onFavoritePressed();
   }

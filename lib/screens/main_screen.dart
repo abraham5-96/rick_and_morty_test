@@ -32,7 +32,7 @@ class _MainScreenState extends State<MainScreen> {
           if (index == 1) {
             context.read<FavoritesViewModel>().refresh();
           }
-          // При возврате на главную синхронизируем состояние избранного
+          // При возврате на главную синхронизируется состояние избранного
           if (index == 0) {
             context.read<HomeViewModel>().syncFavorites();
           }

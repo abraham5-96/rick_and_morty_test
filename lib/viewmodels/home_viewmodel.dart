@@ -71,7 +71,7 @@ class HomeViewModel extends ChangeNotifier {
   Future<void> loadMore() async {
     if (_isLoading || !_hasMore) return;
     _isLoading = true;
-    _errorMessage = null; // сбрасываем ошибку при новой попытке
+    _errorMessage = null; // сбрасывается ошибка при новой попытке
     notifyListeners();
 
     try {
